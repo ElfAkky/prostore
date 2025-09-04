@@ -19,6 +19,8 @@ import { revalidatePath } from 'next/cache';
 import { Prisma } from '@prisma/client';
 import { getMyCart } from './cart.actions';
 
+// bu sayfayi degistirmelisin !!!
+
 // Sign in the user with credentials
 export async function signInWithCredentials(
   prevState: unknown,
